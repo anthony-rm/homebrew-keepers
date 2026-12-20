@@ -4,8 +4,7 @@ cask "keepers" do
   version "0.2.0"
   sha256 "89b9d7d153452dca965a0ca6c484e6af1b7a6a2b1162b4948d7f7d9553566bdd"
 
-  url "https://github.com/anthony-rm/keepers/releases/download/v#{version}/Keepers-#{version}.zip",
-      verified: "github.com/anthony-rm/keepers/"
+  url "https://github.com/anthony-rm/keepers/releases/download/v#{version}/Keepers-#{version}.zip"
   name "Keepers"
   desc "Find and clear near-duplicate photos in Apple Photos"
   homepage "https://github.com/anthony-rm/keepers"
@@ -15,7 +14,7 @@ cask "keepers" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Keepers.app"
 
