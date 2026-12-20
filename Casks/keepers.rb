@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 cask "keepers" do
   version "0.2.0"
   sha256 "89b9d7d153452dca965a0ca6c484e6af1b7a6a2b1162b4948d7f7d9553566bdd"
