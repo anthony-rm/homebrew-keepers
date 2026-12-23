@@ -3,7 +3,8 @@
 Homebrew tap for [Keepers](https://github.com/anthony-rm/keepers).
 
 ```bash
-brew trust --tap anthony-rm/keepers
+brew tap anthony-rm/keepers
+brew trust --cask anthony-rm/keepers/keepers
 brew install --cask anthony-rm/keepers/keepers
 ```
 
