@@ -1,12 +1,13 @@
 # homebrew-keepers
 
-Homebrew tap for [Keepers](https://github.com/anthony-rm/keepers).
+This tap has moved to the [Lightfast tap](https://github.com/anthony-rm/lightfast).
 
 ```bash
-brew tap anthony-rm/keepers
-brew trust --cask anthony-rm/keepers/keepers
-brew install --cask anthony-rm/keepers/keepers
+brew untap anthony-rm/keepers
+brew tap anthony-rm/lightfast
+brew trust --cask anthony-rm/lightfast/keepers
+brew install --cask anthony-rm/lightfast/keepers
 ```
 
-Keepers is ad-hoc signed and not notarized by Apple: the first launch needs
-System Settings → Privacy & Security → Open Anyway.
+Existing installs from this tap keep working, but new releases are published
+from `anthony-rm/lightfast`.
